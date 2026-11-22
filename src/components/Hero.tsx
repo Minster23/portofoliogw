@@ -18,7 +18,7 @@ const Hero: Component = () => {
               {Info.Tentang} <Shows />
             </span>
           </p>
-          <span>Social: </span>
+          <span>Links: </span>
           <div class="mb-2 mt-2 flex flex-wrap gap-2 justify-start items-center">
             <For each={Info.Social}>
               {(i) => (
