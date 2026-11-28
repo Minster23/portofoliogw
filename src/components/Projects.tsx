@@ -9,7 +9,7 @@ const ProjectShow: Component = () => {
           <div>
             <div class="card text-primary-content max-w-64 flex flex-col">
               <div class="card-body">
-                <img src={item.Img} class="h-auto" />
+                <img src={item.Img} />
                 <h2 class="card-title">{item.Title}</h2>
                 <p>{item.Tentang}</p>
                 <div class="card-actions justify-end">
