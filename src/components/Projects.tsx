@@ -7,7 +7,7 @@ const ProjectShow: Component = () => {
       <For each={Info.Project}>
         {(item) => (
           <div>
-            <div class="card outline text-primary-content max-w-64 flex flex-col">
+            <div class="card text-primary-content max-w-64 flex flex-col">
               <div class="card-body">
                 <img src={item.Img} class="h-auto" />
                 <h2 class="card-title">{item.Title}</h2>
