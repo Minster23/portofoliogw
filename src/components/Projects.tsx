@@ -7,15 +7,17 @@ const ProjectShow: Component = () => {
       <For each={Info.Project}>
         {(item) => (
           <div>
-            <div class="card bg-primary text-primary-content max-w-64 flex flex-col">
+            <div class="card outline text-primary-content max-w-64 flex flex-col">
               <div class="card-body">
+                <img src={item.Img} class="h-auto" />
                 <h2 class="card-title">{item.Title}</h2>
                 <p>{item.Tentang}</p>
                 <div class="card-actions justify-end">
                   <button class="btn">
                     <a href={item.Link} target="_blank">
                       Lihat
-                    </a></button>
+                    </a>
+                  </button>
                 </div>
               </div>
             </div>

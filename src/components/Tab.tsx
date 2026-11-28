@@ -5,7 +5,7 @@ import CertShow from "./Cert";
 
 const Tabs: Component = () => {
   return (
-    <div class="tabs tabs-border justify-center">
+    <div class="tabs tabs-box justify-center">
       <input
         type="radio"
         name="my_tabs_2"
@@ -14,14 +14,18 @@ const Tabs: Component = () => {
         checked
       />
       <div class="tab-content border-base-300 bg-base-100 p-10">
-        <ProjectShow/>
+        <ProjectShow />
       </div>
 
-      <input type="radio" name="my_tabs_2" class="tab" aria-label="Certificate and Badge" />
+      <input
+        type="radio"
+        name="my_tabs_2"
+        class="tab"
+        aria-label="Certificate and Badge"
+      />
       <div class="tab-content border-base-300 bg-base-100 p-10">
-        <CertShow/>
+        <CertShow />
       </div>
-
     </div>
   );
 };
