@@ -1,6 +1,6 @@
 {
   "Nama": "Athilah Rafi Nurman",
-  "Tentang": ", seorang mahasiswa S1 Rekayasa Perangkat Lunak dari Telkom University yang memiliki skill",
+  "Tentang": ", seorang mahasiswa S1 Rekayasa Perangkat yang memiliki skill",
   "Skill": [
     {
       "skill": "DevOps",
@@ -21,11 +21,6 @@
       "skill": "System Design",
       "bg": "#059669",
       "icon": "AiOutlinePartition"
-    },
-    {
-      "skill": "Embedded",
-      "bg": "#d97706",
-      "icon": "AiOutlineLaptop"
     },
     {
       "skill": "linux",
@@ -106,5 +101,5 @@
       "Icon" :"FaRegularStar"
     }
   ],
-  "Lang": ["C++", "SQL", "Golang", "Typescript", "Rust"]
+  "Lang": ["C++", "SQL", "Golang", "Typescript"]
 }

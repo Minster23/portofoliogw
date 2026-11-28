@@ -1,8 +1,8 @@
 import { For, useTransition, type Component } from "solid-js";
 import Info from "../konten/Info.json";
 import Shows from "./Show";
-import { Dynamic } from 'solid-js/web';
-import * as Icon from "solid-icons/fa"
+import { Dynamic } from "solid-js/web";
+import * as Icon from "solid-icons/fa";
 
 const Hero: Component = () => {
   return (
@@ -14,7 +14,7 @@ const Hero: Component = () => {
           </h1>
           <p class="py-6">
             <span>
-              Saya {Info.Nama}
+              Saya <a class="kbd">{Info.Nama}</a>
               {Info.Tentang} <Shows />
             </span>
           </p>
@@ -39,8 +39,8 @@ const Hero: Component = () => {
           </div>
         </div>
         <iframe
-          class="rounded-lg md:max-w-178"
-          height="157px"
+          class="rounded-lg md:max-w-178 mb-2 mt-2"
+          height="187px"
           width="88%"
           src="https://git-graph.vercel.app/embed/Minster23?showColorLegend=true&showWeekdayLabels=true&showMonthLabels=true&showTotalCount=true&blockMargin=2&blockRadius=0&blockSize=10&fontSize=14&weekStart=4&year=2026"
         ></iframe>

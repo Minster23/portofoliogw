@@ -25,11 +25,14 @@ const CertShow: Component = () => {
               <div></div>
               <div></div>
             </div>
-
-            {/* Teks sekarang di bawah kartu */}
             <div class="mt-3 text-center sm:text-left">
               <h3 class="font-semibold text-base text-gray-800 dark:text-gray-200">
-                {i.Title} <span><a href={i.Link} target="_blank" class="link link-primary">Goto</a></span>
+                {i.Title}{" "}
+                <span>
+                  <a href={i.Link} target="_blank" class="link link-primary">
+                    Goto
+                  </a>
+                </span>
               </h3>
             </div>
           </div>
