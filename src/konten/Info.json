@@ -23,6 +23,11 @@
       "icon": "AiOutlinePartition"
     },
     {
+      "skill":"Machine Learning",
+      "bg":"#FBFDD8",
+      "icon":"AiOutlineDeploymentUnit"
+    },
+    {
       "skill": "linux",
       "bg": "#262626",
       "icon": "AiOutlineLinux"
