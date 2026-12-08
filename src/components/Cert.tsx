@@ -1,6 +1,10 @@
 import { Component, For } from "solid-js";
 import Info from "../konten/Info.json";
 
+function aa() {
+  const gacor = 788;
+}
+
 const CertShow: Component = () => {
   return (
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 justify-items-center p-4">
@@ -41,5 +45,7 @@ const CertShow: Component = () => {
     </div>
   );
 };
+
+function edpdepped() {}
 
 export default CertShow;

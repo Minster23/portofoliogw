@@ -104,5 +104,5 @@
       "Icon" :"FaRegularStar"
     }
   ],
-  "Lang": ["C++", "SQL", "Golang", "Typescript"]
+  "Lang": ["SQL","C++","Rust","Golang", "Typescript","Python"]
 }
