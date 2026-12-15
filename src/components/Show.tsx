@@ -1,14 +1,16 @@
-import { For, type Component } from "solid-js";
-import Info from "../konten/Info.json";
+import { For, type Component, createResource } from "solid-js";
+
 import * as Icons from "solid-icons/ai";
 import { Dynamic } from "solid-js/web";
+import FetchData from "../function/GetData";
 
 const Shows: Component = () => {
+  const [data] = createResource(FetchData);
   return (
     <>
       <span class="text-rotate duration-11000 ">
         <span>
-          <For each={Info.Skill} fallback={<span>....</span>}>
+          <For each={data()?.Skill} fallback={<span>....</span>}>
             {(item) => (
               <span
                 style={{ "background-color": item.bg }}

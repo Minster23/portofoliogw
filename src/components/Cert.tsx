@@ -1,14 +1,11 @@
-import { Component, For } from "solid-js";
-import Info from "../konten/Info.json";
-
-function aa() {
-  const gacor = 788;
-}
+import { Component, For, createResource } from "solid-js";
+import FetchData from "../function/GetData";
 
 const CertShow: Component = () => {
+  const [data] = createResource(FetchData);
   return (
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 justify-items-center p-4">
-      <For each={Info.Cert}>
+      <For each={data()?.Cert}>
         {(i) => (
           <div class="card w-full max-w-60 flex flex-col">
             <div class="hover-3d relative">
@@ -34,7 +31,7 @@ const CertShow: Component = () => {
                 {i.Title}{" "}
                 <span>
                   <a href={i.Link} target="_blank" class="link link-primary">
-                    Goto
+                    Seeit
                   </a>
                 </span>
               </h3>
@@ -45,7 +42,5 @@ const CertShow: Component = () => {
     </div>
   );
 };
-
-function edpdepped() {}
 
 export default CertShow;

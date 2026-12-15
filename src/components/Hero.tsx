@@ -1,10 +1,19 @@
-import { For, useTransition, type Component } from "solid-js";
-import Info from "../konten/Info.json";
+import {
+  createResource,
+  createSignal,
+  For,
+  useTransition,
+  type Component,
+} from "solid-js";
+
 import Shows from "./Show";
 import { Dynamic } from "solid-js/web";
 import * as Icon from "solid-icons/fa";
+import FetchData from "../function/GetData";
 
 const Hero: Component = () => {
+  const [data] = createResource(FetchData);
+
   return (
     <div class="hero bg-base-200">
       <div class="hero-content flex-col lg:flex-row">
@@ -14,13 +23,13 @@ const Hero: Component = () => {
           </h1>
           <p class="py-6">
             <span>
-              Saya <a class="kbd">{Info.Nama}</a>
-              {Info.Tentang} <Shows />
+              i'm <a class="kbd">{data()?.Nama}</a>
+              {data()?.Tentang} <Shows />
             </span>
           </p>
           <span>Links: </span>
           <div class="mb-2 mt-2 flex flex-wrap gap-2 justify-start items-center hover:cursor-pointer">
-            <For each={Info.Social}>
+            <For each={data()?.Social}>
               {(i) => (
                 <div class="badge badge-md badge-outline kbd">
                   <Dynamic component={Icon[i.Icon]} />
@@ -33,7 +42,7 @@ const Hero: Component = () => {
           </div>
           <span>Languages: </span>
           <div class="flex flex-wrap gap-2 justify-start items-center mt-2">
-            <For each={Info.Lang}>{(i) => <div class="kbd">{i}</div>}</For>
+            <For each={data()?.Lang}>{(i) => <div class="kbd">{i}</div>}</For>
           </div>
         </div>
         <iframe

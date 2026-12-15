@@ -1,5 +1,5 @@
 import { type Component } from "solid-js";
-import Info from "../konten/Info.json";
+
 import ProjectShow from "./Projects";
 import CertShow from "./Cert";
 
